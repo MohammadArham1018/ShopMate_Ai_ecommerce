@@ -25,6 +25,9 @@
 
 * 🛍️ **User App:** https://ecommerce-ai-webapp.netlify.app/
 * 📊 **Admin Dashboard:** https://ecommerce-admin-dashboard-mz.netlify.app/
+* 🔐 Admin Dashboard Demo:
+Email: admin123@gmail.com
+Password: admin123
 
 ---
 
