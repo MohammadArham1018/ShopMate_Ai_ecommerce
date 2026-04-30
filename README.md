@@ -28,6 +28,17 @@
 * 🔐 Admin Dashboard Demo:
 Email: admin123@gmail.com
 Password: admin123
+## 💳 Stripe Test Payment Details
+
+Use the following card details to test payments in development mode:
+
+* **Card Number:** 4242 4242 4242 4242
+* **Expiry Date:** Any future date (e.g., 12/34)
+* **CVC:** Any 3-digit number (e.g., 123)
+* **ZIP Code:** Any valid ZIP (e.g., 12345)
+
+> ⚠️ These are test credentials provided by Stripe. No real money will be charged.
+
 
 ---
 
